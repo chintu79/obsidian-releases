@@ -45540,5 +45540,12 @@
     "author": "Aluxes",
     "description": "A modular desktop homepage for journals, tasks, plans, file groups, and writing activity. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ashenashes/homepage-studio"
+  },
+  {
+    "id": "obsync-p2p",
+    "name": "Obsync",
+    "author": "Obsync contributors",
+    "description": "Free, local-first P2P sync for your vault. No cloud, no account.",
+    "repo": "chintu79/obsync-plugin"
   }
 ]
